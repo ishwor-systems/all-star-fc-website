@@ -8,7 +8,7 @@ This repository contains a multi-page club website built with HTML, CSS, and Jav
 
 ## Features
 
-- Responsive public pages for home, about, teams, fixtures, gallery, sponsors, and contact
+- Responsive public pages for home, about, teams, fixtures, gallery,willingness, sponsors, and contact
 - Shared header, footer, and page rendering through JavaScript
 - Multilingual content support for English, Finnish, and Nepali labels
 - Firebase Hosting configuration with clean URLs, cahche headers, and security headers
