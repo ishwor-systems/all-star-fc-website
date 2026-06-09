@@ -1,0 +1,11 @@
+.venv/
+.codex-temp/
+.ipynb_checkpoints/
+debug.log
+.vscode/
+JavaCommand/
+LearningJourney/
+PythonforData/
+brave_backup_*/
+core-java-lab/
+data-engineering-lab/
